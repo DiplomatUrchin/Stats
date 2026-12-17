@@ -1,4 +1,4 @@
-const CACHE_NAME = "statistik-app-v42";
+const CACHE_NAME = "statistik-app-v45";
 
 // Dateien, die wirklich gecached werden sollen
 const ASSETS = [
