@@ -1004,6 +1004,246 @@ body.dark .badge-app-icon-button{
     margin-top:4px;
 }
 
+/* ===== DRINKS WRAPPED ===== */
+
+.wrapped-open-btn {
+    width: 100%;
+    padding: 15px;
+    margin: 10px 0 18px;
+    border: none;
+    border-radius: 14px;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    background: linear-gradient(110deg, #7138c8, #e34e9a, #f39b45);
+    cursor: pointer;
+    box-shadow: 0 5px 18px rgba(120, 55, 190, 0.25);
+}
+
+.wrapped-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: #100d1c;
+    color: white;
+    overflow: hidden;
+}
+
+.wrapped-overlay.active {
+    display: flex;
+    flex-direction: column;
+}
+
+.wrapped-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    gap: 10px;
+}
+
+.wrapped-top select {
+    width: auto;
+    max-width: 130px;
+    margin: 0;
+    padding: 8px;
+    border-radius: 9px;
+}
+
+.wrapped-close {
+    border: none;
+    background: rgba(255,255,255,0.15);
+    color: white;
+    border-radius: 50%;
+    width: 38px;
+    height: 38px;
+    font-size: 20px;
+}
+
+.wrapped-progress {
+    display: flex;
+    gap: 5px;
+    padding: 0 15px 12px;
+}
+
+.wrapped-progress span {
+    height: 4px;
+    flex: 1;
+    border-radius: 10px;
+    background: rgba(255,255,255,0.25);
+}
+
+.wrapped-progress span.active {
+    background: white;
+}
+
+.wrapped-card {
+    flex: 1;
+    margin: 0 12px 12px;
+    border-radius: 24px;
+    padding: 25px 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    overflow-y: auto;
+    box-sizing: border-box;
+    animation: wrappedFade 0.35s ease;
+}
+
+@keyframes wrappedFade {
+    from {
+        opacity: 0;
+        transform: translateX(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.wrapped-card.purple {
+    background: linear-gradient(145deg, #20163e, #7137a5, #d44d91);
+}
+
+.wrapped-card.green {
+    background: linear-gradient(145deg, #123b3b, #147b70, #55b99b);
+}
+
+.wrapped-card.pink {
+    background: linear-gradient(145deg, #421d3a, #9e3e76, #e879a5);
+}
+
+.wrapped-card.orange {
+    background: linear-gradient(145deg, #482819, #a65c2b, #e8a34e);
+}
+
+.wrapped-card.blue {
+    background: linear-gradient(145deg, #17264e, #345a9c, #718de0);
+}
+
+.wrapped-card.teal {
+    background: linear-gradient(145deg, #173b39, #267b69, #8acb9b);
+}
+
+.wrapped-card.final {
+    background: linear-gradient(145deg, #25143f, #7135a0, #d64d9b);
+}
+
+
+/* ===== WRAPPED EXTRA EFFEKTE ===== */
+
+.wrapped-card {
+    position: relative;
+    isolation: isolate;
+}
+
+.wrapped-card::before {
+    content: "";
+    position: absolute;
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.09);
+    top: -90px;
+    right: -80px;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.wrapped-card::after {
+    content: "";
+    position: absolute;
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.06);
+    bottom: -65px;
+    left: -60px;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.wrapped-number {
+    text-shadow: 0 5px 25px rgba(0,0,0,0.18);
+    letter-spacing: -2px;
+}
+
+.wrapped-heading {
+    text-shadow: 0 3px 15px rgba(0,0,0,0.15);
+}
+
+.wrapped-eyebrow {
+    text-transform: uppercase;
+}
+
+
+.wrapped-eyebrow {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    opacity: 0.8;
+    margin-bottom: 20px;
+}
+
+.wrapped-heading {
+    font-size: clamp(30px, 8vw, 48px);
+    line-height: 1.05;
+    font-weight: 900;
+    margin: 0 0 18px;
+}
+
+.wrapped-number {
+    font-size: clamp(65px, 19vw, 105px);
+    line-height: 1;
+    font-weight: 900;
+    margin: 15px 0;
+    overflow-wrap: anywhere;
+}
+
+.wrapped-subtitle {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.wrapped-description {
+    font-size: 15px;
+    line-height: 1.6;
+    opacity: 0.9;
+}
+
+.wrapped-emoji {
+    font-size: 65px;
+    margin: 12px 0;
+}
+
+.wrapped-navigation {
+    display: flex;
+    gap: 10px;
+    padding: 0 12px 18px;
+}
+
+.wrapped-navigation button {
+    flex: 1;
+    border: none;
+    border-radius: 13px;
+    padding: 14px;
+    font-weight: bold;
+    font-size: 15px;
+    background: rgba(255,255,255,0.15);
+    color: white;
+}
+
+.wrapped-navigation button:last-child {
+    background: white;
+    color: #241633;
+}
+
+.wrapped-navigation button:disabled {
+    opacity: 0.3;
+}
+
 #badBadgeList .badge-description{
     font-size:9px;
     line-height:1.25;
@@ -1213,7 +1453,21 @@ body.dark .win-streak-active::before {
     <div id="dashboardBadgeIcon" class="dashboard-badge-icon"></div>
     <h2>Statistik</h2>
 </div>
+
 <div id="pinnedScoreGoal"></div>
+
+<div id="pinnedScoreGoal"></div>
+
+<button
+    id="newWrappedButton"
+    class="wrapped-open-btn"
+    onclick="openNewWrapped()"
+    style="display:none;"
+>
+    Dein Drinks Wrapped
+</button>
+
+<div id="dashboard">
 
 <div id="dashboard">
 
@@ -1440,6 +1694,701 @@ function adjustE(e, drink){
 function save(){
     localStorage.setItem("offline_app", JSON.stringify(data));
 }
+
+// ===== DRINKS WRAPPED =====
+
+let wrappedSlides = [];
+let wrappedIndex = 0;
+
+function getDrinkName(code){
+    const names = {
+        "05": "Bier 0,5",
+        "033": "Bier 0,33",
+        "small": "Kein Bier"
+    };
+
+    return names[code] || "Unbekannt";
+}
+
+
+function openWrapped(targetYear = null){
+
+    const overlay = document.getElementById("wrappedOverlay");
+
+    if(!overlay) return;
+
+    const yearSelect = document.getElementById("wrappedYear");
+
+    const years = [...new Set(
+        data.v
+            .filter(e => e.time)
+            .map(e => new Date(e.time).getFullYear())
+    )].sort((a,b) => b-a);
+
+    const currentYear = new Date().getFullYear();
+
+    if(!years.includes(currentYear)){
+        years.unshift(currentYear);
+    }
+
+    // Gewünschtes Jahr auswählen
+    const selectedYear = targetYear !== null
+        ? targetYear
+        : currentYear;
+
+    if(!years.includes(selectedYear)){
+        years.unshift(selectedYear);
+    }
+
+    yearSelect.innerHTML = years.map(y =>
+        `<option value="${y}">${y}</option>`
+    ).join("");
+
+    yearSelect.value = selectedYear;
+
+    createWrapped();
+
+    // Erstes Öffnen des neuen Jahres speichern
+    const now = new Date();
+
+    if(
+        now.getMonth() >= 0 &&
+        selectedYear === currentYear - 1
+    ){
+        data.wrappedSeenYear = selectedYear;
+        save();
+    }
+
+    overlay.classList.add("active");
+}
+
+function openNewWrapped(){
+
+    const previousYear = new Date().getFullYear() - 1;
+
+    // Merken, dass der einmalige Button bereits gedrückt wurde
+    data.wrappedSeenYear = previousYear;
+    save();
+
+    // Button ausblenden
+    document.getElementById("newWrappedButton").style.display = "none";
+
+    // Wrapped des vergangenen Jahres öffnen
+    openWrapped(previousYear);
+}
+
+
+function checkNewYearWrapped(){
+
+    const currentYear = new Date().getFullYear();
+    const previousYear = currentYear - 1;
+
+    // Prüfen, ob es Einträge aus dem vergangenen Jahr gibt
+    const hasPreviousYearEntries = data.v.some(e =>
+        e.time &&
+        new Date(e.time).getFullYear() === previousYear
+    );
+
+    // Ohne Einträge aus dem vergangenen Jahr kein neues Wrapped
+    if(!hasPreviousYearEntries) return;
+
+    // Wrapped dauerhaft freischalten
+    if(data.wrappedAvailable !== true){
+        data.wrappedAvailable = true;
+        save();
+    }
+
+    // Wrapped im Einstellungsmenü verfügbar machen
+    const settingsButton = document.getElementById(
+        "wrappedSettingsButton"
+    );
+
+    if(settingsButton){
+        settingsButton.style.display = "block";
+    }
+
+    // Prüfen, ob der einmalige Button bereits gedrückt wurde
+    if(Number(data.wrappedSeenYear) === previousYear){
+        return;
+    }
+
+    // Einmaligen Button im Hauptmenü anzeigen
+    const newButton = document.getElementById("newWrappedButton");
+
+    if(newButton){
+        newButton.style.display = "block";
+    }
+}
+
+
+
+function closeWrapped(){
+    document.getElementById("wrappedOverlay")
+        .classList.remove("active");
+}
+
+function createWrapped(){
+
+    const year = Number(
+        document.getElementById("wrappedYear").value
+    );
+
+    const entries = data.v.filter(e => {
+        return e.time &&
+            new Date(e.time).getFullYear() === year;
+    });
+
+    const months = [
+        "Januar", "Februar", "März", "April",
+        "Mai", "Juni", "Juli", "August",
+        "September", "Oktober", "November", "Dezember"
+    ];
+
+    const weekdays = [
+        "Sonntag", "Montag", "Dienstag",
+        "Mittwoch", "Donnerstag", "Freitag", "Samstag"
+    ];
+
+    const drinkCounts = {};
+    const weekdayCounts = Array(7).fill(0);
+    const monthCounts = Array(12).fill(0);
+    const dayCounts = {};
+
+    entries.forEach(e => {
+
+        const date = new Date(e.time);
+
+        drinkCounts[e.drink] =
+            (drinkCounts[e.drink] || 0) + 1;
+
+        weekdayCounts[date.getDay()]++;
+
+        monthCounts[date.getMonth()]++;
+
+        const dayKey =
+            date.getFullYear() + "-" +
+            date.getMonth() + "-" +
+            date.getDate();
+
+        dayCounts[dayKey] =
+            (dayCounts[dayKey] || 0) + 1;
+    });
+
+    const total = entries.length;
+
+    const topDrink = Object.entries(drinkCounts)
+        .sort((a,b) => b[1]-a[1])[0];
+
+    const topWeekday = weekdayCounts
+        .map((count,index) => ({count,index}))
+        .sort((a,b) => b.count-a.count)[0];
+
+    const topMonth = monthCounts
+        .map((count,index) => ({count,index}))
+        .sort((a,b) => b.count-a.count)[0];
+
+    const recordDay = Object.entries(dayCounts)
+        .sort((a,b) => b[1]-a[1])[0];
+
+    const uniqueDrinks = Object.keys(drinkCounts).length;
+
+    // ===== ZUSÄTZLICHE WRAPPED STATISTIKEN =====
+
+// Gesamtwürfe und Treffer
+const totalThrows = entries.reduce((sum,e) =>
+    sum + (Number(e.w) || 0), 0);
+
+const totalHits = entries.reduce((sum,e) =>
+    sum + (Number(e.t) || 0), 0);
+
+const hitRate = totalThrows > 0
+    ? Math.round(totalHits / totalThrows * 100)
+    : 0;
+
+// Siege
+const wins = entries.filter(e => e.win).length;
+
+const winRate = total > 0
+    ? Math.round(wins / total * 100)
+    : 0;
+
+// Tropf
+const tropfCount = entries.filter(e => e.tropf).length;
+
+const tropfRate = total > 0
+    ? Math.round(tropfCount / total * 100)
+    : 0;
+
+// Verschiedene Orte
+const placeCounts = {};
+
+entries.forEach(e => {
+    if(e.place && e.place.trim() !== ""){
+        placeCounts[e.place] =
+            (placeCounts[e.place] || 0) + 1;
+    }
+});
+
+const topPlace = Object.entries(placeCounts)
+    .sort((a,b) => b[1] - a[1])[0];
+
+// Turnierrunden
+const tournamentRounds =
+    entries.filter(e => e.isTournament).length;
+
+    
+// ===== WEITERE WRAPPED STATISTIKEN =====
+
+// Niederlagen
+const losses = total - wins;
+
+// Teamgrößen
+const aloneCount = entries.filter(e =>
+    e.teamSize === "alone"
+).length;
+
+const duoCount = entries.filter(e =>
+    e.teamSize === "2er"
+).length;
+
+const teamCount = entries.filter(e =>
+    e.teamSize === "team"
+).length;
+
+// Durchschnittliche Würfe und Treffer
+const averageThrows = total > 0
+    ? (totalThrows / total).toFixed(1)
+    : 0;
+
+const averageHits = total > 0
+    ? (totalHits / total).toFixed(1)
+    : 0;
+
+// Anteil der Siege und Niederlagen
+const lossRate = total > 0
+    ? Math.round(losses / total * 100)
+    : 0;
+
+// Anzahl unterschiedlicher Orte
+const uniquePlaces = Object.keys(placeCounts).length;
+
+// Durchschnittliche Trefferquote pro Eintrag
+const averageHitRate = totalThrows > 0
+    ? (totalHits / totalThrows * 100).toFixed(1)
+    : 0;
+
+// Aktivster Ort
+const topPlaceName = topPlace
+    ? topPlace[0]
+    : "Kein Ort";
+
+// Anteil des meistgenutzten Getränks
+const topDrinkRate = total > 0 && topDrink
+    ? Math.round(topDrink[1] / total * 100)
+    : 0;
+
+
+// Durchschnittliche Einträge pro aktivem Tag
+const activeDays = Object.keys(dayCounts).length;
+
+const averagePerDay = activeDays > 0
+    ? (total / activeDays).toFixed(1)
+    : 0;
+
+// Längste Serie aufeinanderfolgender aktiver Tage
+const sortedDays = Object.keys(dayCounts).sort();
+
+let currentDayStreak = 0;
+let longestDayStreak = 0;
+let previousDay = null;
+
+sortedDays.forEach(day => {
+
+    const parts = day.split("-").map(Number);
+
+    const date = new Date(
+        parts[0],
+        parts[1],
+        parts[2]
+    );
+
+    if(previousDay){
+
+        const difference =
+            Math.round((date - previousDay) / 86400000);
+
+        if(difference === 1){
+            currentDayStreak++;
+        } else {
+            currentDayStreak = 1;
+        }
+
+    } else {
+        currentDayStreak = 1;
+    }
+
+    longestDayStreak = Math.max(
+        longestDayStreak,
+        currentDayStreak
+    );
+
+    previousDay = date;
+});
+
+    let title = "THE CLASSIC";
+    let titleText = "Du bleibst deinen Favoriten treu.";
+
+    if(uniqueDrinks >= 3){
+        title = "THE EXPLORER";
+        titleText = "Du hast verschiedene Getränke ausprobiert.";
+    }
+
+    const weekendCount =
+        weekdayCounts[0] + weekdayCounts[6];
+
+    const weekdayCount =
+        weekdayCounts.slice(1,6).reduce((a,b) => a+b,0);
+
+    if(weekendCount > weekdayCount){
+        title = "THE WEEKENDER";
+        titleText = "Deine Einträge konzentrieren sich aufs Wochenende.";
+    }
+
+    if(total === 0){
+
+        wrappedSlides = [{
+            color: "purple",
+            eyebrow: "DEIN JAHR",
+            heading: "Noch keine Daten!",
+            number: "🍹",
+            subtitle: "Dein Wrapped wartet auf dich.",
+            description: "Für dieses Jahr wurden noch keine Einträge gespeichert."
+        }];
+
+    } else {
+
+        
+wrappedSlides = [
+
+    // 01 – INTRO
+    {
+        color: "purple",
+        heading: "DEIN DRINKS WRAPPED",
+        number: year,
+        subtitle: "Zeit für deinen Rückblick.",
+        description: "Ein Jahr voller Einträge. Hier ist deine persönliche Zusammenfassung."
+    },
+
+    // 02 – GESAMT
+    {
+        color: "green",
+        heading: "Das war deine Zahl.",
+        number: total,
+        subtitle: "Getränke-Einträge",
+        description: "So viele Einträge hast du im Jahr " + year + " gespeichert."
+    },
+
+    // 03 – FAVORIT
+    {
+        color: "pink",
+        heading: "Dein Favorit.",
+        number: topDrink ? getDrinkName(topDrink[0]) : "-",
+        subtitle: "🏆 Platz 1",
+        description: topDrink
+            ? "Dieses Getränk hast du " + topDrink[1] +
+              " Mal eingetragen. Das sind " + topDrinkRate +
+              "% deiner Einträge!"
+            : "Keine Daten vorhanden."
+    },
+
+    // 04 – WOCHENTAG
+    {
+        color: "orange",
+        heading: "Dein aktivster Wochentag.",
+        number: topWeekday.count > 0
+            ? weekdays[topWeekday.index]
+            : "-",
+        subtitle: "📅 Dein Lieblingstag",
+        description: topWeekday.count +
+            " Einträge an diesem Wochentag."
+    },
+
+    // 05 – MONAT
+    {
+        color: "blue",
+        heading: "Dein stärkster Monat.",
+        number: topMonth.count > 0
+            ? months[topMonth.index]
+            : "-",
+        subtitle: topMonth.count + " Einträge",
+        description: "In diesem Monat war bei dir am meisten los."
+    },
+
+    // 06 – REKORDTAG
+    {
+        color: "teal",
+        heading: "Dein Rekordtag.",
+        number: recordDay ? recordDay[1] : 0,
+        subtitle: "Einträge an einem Tag",
+        description: recordDay
+            ? "Dein Rekord war am " +
+              new Date(
+                  Number(recordDay[0].split("-")[0]),
+                  Number(recordDay[0].split("-")[1]),
+                  Number(recordDay[0].split("-")[2])
+              ).toLocaleDateString("de-DE") + "."
+            : "Noch kein Rekord vorhanden."
+    },
+
+    // 07 – TREFFER-MASCHINE
+    {
+        color: "blue",
+        heading: "Du hast abgeliefert!",
+        number: hitRate + "%",
+        subtitle: "🎯 Deine Trefferquote",
+        description: "Insgesamt " + totalHits +
+            " Treffer bei " + totalThrows +
+            " Würfen. Im Schnitt " + averageHits +
+            " Treffer pro Eintrag."
+    },
+
+    // 08 – CHAMPION
+    {
+        color: "orange",
+        heading: "Deine Erfolgsbilanz.",
+        number: wins,
+        subtitle: "🏆 Siege",
+        description: wins + " Siege und " + losses +
+            " Niederlagen. Deine Siegquote liegt bei " +
+            winRate + "%."
+    },
+
+    // 09 – TROPF-LEGENDE
+    {
+        color: "pink",
+        heading: "Ups ... das lief nicht immer glatt.",
+        number: tropfCount,
+        subtitle: "💀 Tropfrunden",
+        description: "Du bist in " + tropfCount +
+            " Runden getropft. Das entspricht " +
+            tropfRate + "% deiner Einträge."
+    },
+
+    // 10 – LIEBLINGSSPOT
+    {
+        color: "green",
+        heading: "Dein Stammplatz.",
+        number: topPlaceName,
+        subtitle: "📍 Dein Lieblingsspot",
+        description: topPlace
+            ? "Hier hast du " + topPlace[1] +
+              " Einträge gesammelt. Insgesamt kennst du " +
+              uniquePlaces + " verschiedene Orte."
+            : "Du hast noch keine Orte eingetragen."
+    },
+
+    // 11 – STREAK
+    {
+        color: "final",
+        heading: "Du warst nicht zu stoppen!",
+        number: longestDayStreak,
+        subtitle: "🔥 Tage in Folge",
+        description: "Das war deine längste Serie aufeinanderfolgender aktiver Tage im Jahr " +
+            year + ". Insgesamt warst du an " +
+            activeDays + " verschiedenen Tagen aktiv."
+    },
+
+    // 12 – TEAMPLAYER
+    {
+        color: "teal",
+        heading: "Mit wem spielst du?",
+        number: teamCount,
+        subtitle: "👥 Team-Runden",
+        description: "Alleine: " + aloneCount +
+            " | 2er: " + duoCount +
+            " | Team: " + teamCount +
+            ". So sah deine Teamverteilung aus."
+    },
+
+    // 13 – TURNIER
+    {
+        color: "purple",
+        heading: "Turnier-Modus aktiviert!",
+        number: tournamentRounds,
+        subtitle: "🥇 Turnierrunden",
+        description: "So viele Turnierrunden hast du im Jahr " +
+            year + " absolviert."
+    },
+
+    // 14 – DURCHSCHNITT
+    {
+        color: "blue",
+        heading: "Deine Durchschnittswerte.",
+        number: averageThrows,
+        subtitle: "🎲 Würfe pro Eintrag",
+        description: "Du hast durchschnittlich " +
+            averageHits + " Treffer pro Eintrag erzielt."
+    },
+
+    // 15 – PERSÖNLICHER TITEL
+    {
+        color: "final",
+        heading: "Dein persönlicher Titel.",
+        number: title,
+        subtitle: "✨ " + title,
+        description: titleText + " Das war dein Jahr " + year + "!"
+    }
+
+];
+
+// Nummerierung automatisch anpassen
+wrappedSlides.forEach((slide, index) => {
+    slide.eyebrow =
+        (index + 1).toString().padStart(2, "0") +
+        " / " + wrappedSlides.length;
+});
+
+    }
+
+    wrappedIndex = 0;
+    renderWrappedSlide();
+}
+
+function renderWrappedSlide(){
+
+    const slide = wrappedSlides[wrappedIndex];
+
+    const card = document.getElementById("wrappedCard");
+
+    card.className = "wrapped-card " + slide.color;
+
+    card.innerHTML = `
+        <div class="wrapped-eyebrow">
+            ${slide.eyebrow}
+        </div>
+
+        <h1 class="wrapped-heading">
+            ${slide.heading}
+        </h1>
+
+        <div class="wrapped-number">
+            ${slide.number}
+        </div>
+
+        <div class="wrapped-subtitle">
+            ${slide.subtitle}
+        </div>
+
+        <div class="wrapped-description">
+            ${slide.description}
+        </div>
+    `;
+
+    const progress = document.getElementById("wrappedProgress");
+
+    progress.innerHTML = wrappedSlides.map((s,i) =>
+        `<span class="${i <= wrappedIndex ? "active" : ""}"></span>`
+    ).join("");
+
+    document.getElementById("wrappedBack").disabled =
+        wrappedIndex === 0;
+
+    document.getElementById("wrappedNext").innerText =
+        wrappedIndex === wrappedSlides.length - 1
+            ? "Fertig ✓"
+            : "Weiter →";
+}
+
+function nextWrapped(){
+
+    if(wrappedIndex < wrappedSlides.length - 1){
+        wrappedIndex++;
+        renderWrappedSlide();
+    } else {
+        closeWrapped();
+    }
+}
+
+function previousWrapped(){
+
+    if(wrappedIndex > 0){
+        wrappedIndex--;
+        renderWrappedSlide();
+    }
+}
+
+
+// ===== BACKUP STATUS =====
+
+function getBackupInfo(){
+
+    const lastBackup = Number(data.lastBackupTime) || 0;
+
+    // Anzahl der Einträge beim letzten Backup
+    const backupCount = Number(data.lastBackupDrinkCount) || 0;
+
+    const currentCount = data.v.length;
+
+    const newDrinks = Math.max(0, currentCount - backupCount);
+
+    if(!lastBackup){
+        return {
+            days: null,
+            newDrinks,
+            text: "Noch kein Backup gespeichert."
+        };
+    }
+
+    const difference = Date.now() - lastBackup;
+
+    const days = Math.floor(
+        difference / (24 * 60 * 60 * 1000)
+    );
+
+    const hours = Math.floor(
+        (difference % (24 * 60 * 60 * 1000))
+        / (60 * 60 * 1000)
+    );
+
+    return {
+        days,
+        hours,
+        newDrinks,
+        text: `${days} Tage und ${hours} Stunden`
+    };
+}
+
+
+// Backup-Anzeige aktualisieren
+
+function updateBackupStatus(){
+
+    const element = document.getElementById("backupStatus");
+
+    if(!element) return;
+
+    const info = getBackupInfo();
+
+    if(info.days === null){
+
+        element.innerHTML = `
+            <b>💾 Backup-Status</b><br>
+            Noch kein Backup gespeichert.<br>
+            Neue Getränke: ${info.newDrinks}
+        `;
+
+        return;
+    }
+
+    element.innerHTML = `
+        <b>💾 Backup-Status</b><br>
+        Letztes Backup vor:<br>
+        <b>${info.text}</b><br>
+        Neue Getränke seitdem:<br>
+        <b>${info.newDrinks}</b>
+    `;
+}
+
 
 function openScoreGoals(){ 
     document.getElementById("settingsMenu").style.display = "none";
@@ -4462,36 +5411,43 @@ if("serviceWorker" in navigator){
 
 /* ===== BACKUP ERINNERUNG ALLE 3 TAGE ===== */
 
+
 function checkBackupReminder(){
 
-    const backupKey = "lastBackupReminder";
     const interval = 3 * 24 * 60 * 60 * 1000;
+
+    // Beim ersten Start ohne bisherigen Backup-Zeitpunkt
+    if(!data.lastBackupTime){
+
+        data.lastBackupTime = Date.now();
+        data.lastBackupDrinkCount = data.v.length;
+
+        save();
+    }
 
     const now = Date.now();
 
-    const lastReminder = Number(
-        localStorage.getItem(backupKey)
-    );
+    const difference = now - data.lastBackupTime;
 
-    // Beim ersten Start 3 Tage warten
-    if(!lastReminder){
-        localStorage.setItem(backupKey, now);
-        return;
-    }
+    updateBackupStatus();
 
-    // Prüfen, ob 3 Tage vergangen sind
-    if(now - lastReminder >= interval){
+    // Nach 3 Tagen erinnern
+    if(difference >= interval){
 
-        // Zeitpunkt der Erinnerung speichern
-        localStorage.setItem(backupKey, now);
+        const info = getBackupInfo();
 
         setTimeout(() => {
 
             const backup = confirm(
-                "💾 Backup-Erinnerung\n\n" +
-                "Es sind 3 Tage vergangen.\n\n" +
-                "Möchtest du jetzt ein Backup " +
-                "erstellen und deine Daten exportieren?"
+                "💾 BACKUP-ERINNERUNG\n\n" +
+
+                "Du hast seit " + info.text +
+                " kein Backup mehr erstellt.\n\n" +
+
+                "Neue Getränke seit dem letzten Backup: " +
+                info.newDrinks + "\n\n" +
+
+                "Möchtest du jetzt ein Backup erstellen?"
             );
 
             if(backup){
@@ -4503,8 +5459,25 @@ function checkBackupReminder(){
 }
 
 
+
+
 function exportData(){
-    const blob = new Blob([JSON.stringify(data, null, 2)], {type: "application/json"});
+
+    // Zeitpunkt des Backups speichern
+    data.lastBackupTime = Date.now();
+
+    // Aktuelle Anzahl der Getränke festhalten
+    data.lastBackupDrinkCount = data.v.length;
+
+    // Daten lokal speichern
+    save();
+
+    // Backup erstellen
+    const blob = new Blob(
+        [JSON.stringify(data, null, 2)],
+        {type: "application/json"}
+    );
+
     const url = URL.createObjectURL(blob);
 
     const a = document.createElement("a");
@@ -4513,7 +5486,11 @@ function exportData(){
     a.click();
 
     URL.revokeObjectURL(url);
+
+    // Anzeige aktualisieren
+    updateBackupStatus();
 }
+
 
 function importData(event){
     const file = event.target.files[0];
@@ -4565,8 +5542,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // Backup-Erinnerung prüfen
     checkBackupReminder();
+    updateBackupStatus();
+    
 
-
+        // Drinks Wrapped prüfen und gegebenenfalls freischalten
+    checkNewYearWrapped();
 });
 
 function updateDarkButton(){
@@ -5742,6 +6722,15 @@ function renderTournaments(){
         Darkmode
     </button>
 
+
+<button id="wrappedSettingsButton" style="display:none;" onclick="
+    document.getElementById('settingsMenu').style.display = 'none';
+    openWrapped();
+">
+    ✨ Drinks Wrapped
+</button>
+
+
     <button onclick="managePlaces()">
         Orte bearbeiten
     </button>
@@ -5770,6 +6759,13 @@ function renderTournaments(){
     </select>
 
 </div>
+
+
+<div id="backupStatus" class="settings-section"
+     style="font-size:12px; line-height:1.6;">
+    Backup-Status wird geladen...
+</div>
+
 
     <button onclick="exportData()">
         Export
@@ -5908,6 +6904,48 @@ function renderTournaments(){
             Fertig
         </button>
     </div>
+</div>
+
+<!-- ===== DRINKS WRAPPED ANZEIGE ===== -->
+
+<div id="wrappedOverlay" class="wrapped-overlay">
+
+    <div class="wrapped-top">
+
+        <div>
+            <b>✨ DRINKS WRAPPED</b>
+        </div>
+
+        <select id="wrappedYear" onchange="createWrapped()">
+        </select>
+
+        <button class="wrapped-close"
+                onclick="closeWrapped()">
+            ×
+        </button>
+
+    </div>
+
+    <div id="wrappedProgress" class="wrapped-progress">
+    </div>
+
+    <div id="wrappedCard" class="wrapped-card purple">
+    </div>
+
+    <div class="wrapped-navigation">
+
+        <button id="wrappedBack"
+                onclick="previousWrapped()">
+            ← Zurück
+        </button>
+
+        <button id="wrappedNext"
+                onclick="nextWrapped()">
+            Weiter →
+        </button>
+
+    </div>
+
 </div>
 
 
